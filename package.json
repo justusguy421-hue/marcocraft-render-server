@@ -1,0 +1,17 @@
+{
+  "name": "marcocraft-render-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MarcoCraft realtime WebSocket relay and world-state server for Render.com",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js"
+  },
+  "engines": {
+    "node": ">=20 <25"
+  },
+  "dependencies": {
+    "ws": "^8.18.3"
+  }
+}

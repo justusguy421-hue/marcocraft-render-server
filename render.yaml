@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: marcocraft-render-server
+    runtime: node
+    plan: free
+    region: ohio
+    buildCommand: npm install --omit=dev
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeployTrigger: commit
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MAX_MESSAGE_BYTES
+        value: "262144"
+      - key: MAX_CLIENTS_PER_WORLD
+        value: "24"
+      - key: ROOM_IDLE_MS
+        value: "900000"
